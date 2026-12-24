@@ -1,0 +1,14 @@
+{
+  "name": "Field CRM | DrySafe",
+  "short_name": "Field CRM",
+  "id": "/pm-dashboard/",
+  "start_url": "/pm-dashboard/",
+  "scope": "/pm-dashboard/",
+  "display": "browser",
+  "background_color": "#061630",
+  "theme_color": "#061630",
+  "icons": [
+    { "src": "/pm-dashboard/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pm-dashboard/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
